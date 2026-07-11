@@ -45,8 +45,8 @@ Exact steps are in [`GIT_EXERCISE.md`](GIT_EXERCISE.md).
 
 > Fill this in after you complete the exercise. Do not add fake links.
 
-- PR #1 (about-section → main): _paste PR URL here_
-- PR #2 (conflict-demo → main): _paste PR URL here_
+- PR #1 (about-section → main): https://github.com/Bitshank-2338/devweekends-git-github-practice/pull/1
+- PR #2 (conflict-demo → main): https://github.com/Bitshank-2338/devweekends-git-github-practice/pull/2
 
 Screenshots:
 
