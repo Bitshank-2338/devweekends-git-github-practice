@@ -1,0 +1,97 @@
+/* Git Learning Journal — simple, readable styles */
+
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #1f2733;
+  --muted: #5b6472;
+  --primary: #6a4cff;
+  --accent: #ff7a59;
+  --border: #e2e7f0;
+  --radius: 12px;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #6a4cff, #8f6bff);
+  color: #fff;
+  padding: 3rem 0 2.5rem;
+  text-align: center;
+}
+.hero h1 { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.hero p { margin: 0 auto; max-width: 46ch; color: #ece8ff; }
+
+main { padding-block: 2rem; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(31, 39, 51, 0.05);
+}
+.card h2 { margin-top: 0; font-size: 1.3rem; }
+
+.topic-list { margin: 0; padding-left: 1.2rem; color: var(--muted); }
+.topic-list li { margin-bottom: 0.5rem; }
+
+.log { list-style: none; margin: 0; padding: 0; }
+.log li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed var(--border);
+  color: var(--muted);
+}
+.log li:last-child { border-bottom: none; }
+
+.badge {
+  flex-shrink: 0;
+  background: #efeaff;
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.hint { color: var(--muted); font-size: 0.9rem; }
+code {
+  background: #eef1f7;
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+a:focus-visible,
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+@media (min-width: 600px) {
+  .hero { padding: 4rem 0 3rem; }
+}
