@@ -1,5 +1,5 @@
 # Learning Notes — Git & GitHub in my own words
-Current learning focus: Git branches and pull requests.
+Current learning focus: Git branches, pull requests, merging and collaboration.
 These are plain-language notes to help me remember the core ideas. They're written the way
 I'd explain them to a friend.
 
